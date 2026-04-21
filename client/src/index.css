@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-slate-800 font-sans;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .container-max {
+    @apply max-w-7xl mx-auto px-6;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-md;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-2xl bg-deepPlum text-white px-5 py-2.5 text-sm font-medium shadow-md hover:scale-[1.02] transition-transform;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-2xl bg-white text-deepPlum px-5 py-2.5 text-sm font-medium shadow-md hover:scale-[1.02] transition-transform;
+  }
+}
+
